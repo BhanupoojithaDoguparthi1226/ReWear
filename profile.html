@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - ReWear</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/profile.css">
+</head>
+
+<body>
+
+<!-- Floating Background -->
+<div class="background">
+    <span>👕</span>
+    <span>👚</span>
+    <span>🧥</span>
+    <span>👖</span>
+    <span>🧦</span>
+    <span>🧣</span>
+    <span>👗</span>
+    <span>🥼</span>
+</div>
+
+<!-- Navigation -->
+<nav>
+
+    <div class="logo">
+        ♻️ ReWear
+    </div>
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="pickup.html">Pickup</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+    </ul>
+
+</nav>
+
+<!-- Profile Section -->
+
+<section class="profile">
+
+    <div class="profile-card">
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile">
+
+        <h2>My Profile</h2>
+
+        <p class="tag">ReWear User</p>
+
+        <div class="details">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder=" Full name" disabled>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Email Address" disabled>
+
+            <div class="input-box">
+                <label>Gender</label>
+                <select id="gender" disabled>
+                   <option selected>Select Gender</option>
+                   <option>Male</option>
+                   <option>Female</option>
+                   <option>Other</option>
+               </select>
+            </div>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile" placeholder="Mobile Number" disabled>
+
+            <label>Address</label>
+            <input type="text" id="address" placeholder="Address" disabled>
+
+
+        </div>
+
+        
+        <!-- Rewards Section -->
+<div class="rewards-box">
+    <h3>🏆 My Rewards</h3>
+
+    <div class="reward-item">
+    <span>Total Rewards Earned</span>
+    <strong id="rewards">₹0</strong>
+</div>
+
+<div class="reward-item">
+    <span>Clothes Submitted</span>
+    <strong id="clothes">0 kg</strong>
+</div>
+
+<div class="reward-item">
+    <span>Completed Pickups</span>
+    <strong id="pickups">0</strong>
+</div>
+
+<div class="reward-item">
+    <span>Reward Policy</span>
+    <strong>5 kg = ₹100</strong>
+</div>
+</div>
+
+    <button id="editBtn" onclick="editProfile()">Edit Profile</button>
+
+</div>
+</section>
+
+<script src="js/script.js"></script>
+
+<script type="module" src="JS/profile.js"></script>
+<script type="module" src="JS/authCheck.js"></script>
+
+</body>
+</html>

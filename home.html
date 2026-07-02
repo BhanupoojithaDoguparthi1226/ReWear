@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - ReWear</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/home.css">
+</head>
+
+<body>
+
+<!-- Floating Background -->
+<div class="background">
+    <span>👚</span>
+    <span>👕</span>
+    <span>🧣</span>
+    <span>🧥</span>
+    <span>🧦</span>
+    <span>🧣</span>
+    <span>👖</span>
+    <span>👚</span>
+    <span>👚</span>
+</div>
+
+<!-- Navbar -->
+<nav>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <div class="logo">
+        ♻️ ReWear
+    </div>
+
+</nav>
+
+<!-- Sidebar -->
+
+<div class="side-menu" id="sideMenu">
+
+    <a href="home.html">🏠 Home</a>
+
+    <a href="profile.html">👤 Profile</a>
+
+    <a href="pickup.html">🚚 Pickup Schedule</a>
+
+    <a href="history.html">📜 Pickup History</a>
+
+    <a href="about.html">ℹ️ About</a>
+
+    <a href="contact.html">📞 Contact</a>
+
+    <a href="login.html">🚪 Logout</a>
+
+    <a href="admin.html">⚙️ Admin</a>
+
+</div>
+
+<!-- Main Content -->
+
+<section class="home">
+
+    <h2>🌿 Welcome to ReWear</h2>
+
+    <p>
+        Give your old clothes a new life and help create
+        a greener tomorrow.
+    </p>
+
+    <h1>Choose Fabric Type</h1>
+
+   <div class="grid">
+
+    <a href="pickup.html?fabric=Cotton" class="card">🌿 Cotton</a>
+
+    <a href="pickup.html?fabric=Wool" class="card">🐑 Wool</a>
+
+    <a href="pickup.html?fabric=Silk" class="card">✨ Silk</a>
+
+    <a href="pickup.html?fabric=Rayon" class="card">🧵 Rayon</a>
+
+    <a href="pickup.html?fabric=Nylon" class="card">💪 Nylon</a>
+
+    <a href="pickup.html?fabric=Jute" class="card">🌱 Jute</a>
+
+</div>
+
+</section>
+
+<script src="JS/script.js"></script>
+
+<script type="module" src="JS/authCheck.js"></script>
+
+</body>
+</html>

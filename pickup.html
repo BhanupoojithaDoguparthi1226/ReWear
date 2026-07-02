@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pickup Schedule - ReWear</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/pickup.css">
+</head>
+
+<body>
+
+<!-- Floating Background -->
+<div class="background">
+    <span>👕</span>
+    <span>👚</span>
+    <span>🧥</span>
+    <span>👖</span>
+    <span>🧦</span>
+    <span>🧣</span>
+    <span>👗</span>
+    <span>🥼</span>
+</div>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">♻️ ReWear</div>
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="admin.html">Admin</a></li>
+    </ul>
+</nav>
+
+<section class="pickup">
+
+    <h1>Schedule Your Pickup</h1>
+
+    <p class="intro">
+        Choose a convenient date and time for collecting your unused clothes.
+    </p>
+<form id="pickupForm">
+
+    <!-- Customer Name -->
+    <div class="input-box">
+        <label>Customer Name</label>
+        <input type="text" id="customerName" placeholder="Enter your name" required>
+    </div>
+
+    <!-- Fabric Type -->
+    <div class="input-box">
+        <label>Fabric Type</label>
+
+        <select id="fabricSelect" required>
+            <option value="">Select Fabric</option>
+            <option value="Cotton">Cotton</option>
+            <option value="Wool">Wool</option>
+            <option value="Silk">Silk</option>
+            <option value="Rayon">Rayon</option>
+            <option value="Nylon">Nylon</option>
+            <option value="Jute">Jute</option>
+        </select>
+    </div>
+
+    <!-- Weight -->
+    <div class="input-box">
+        <label>Weight (kg)</label>
+        <input type="number" id="weight" min="1" step="0.5" placeholder="Enter weight" required>
+    </div>
+
+    <!-- Pickup Date -->
+    <div class="input-box">
+        <label>Pickup Date</label>
+
+        <input
+            type="text"
+            value="Pickup Date will be assigned after scheduling."
+            readonly>
+    </div>
+
+    <!-- Address -->
+    <div class="input-box">
+        <label>Pickup Address</label>
+
+        <textarea id="address" placeholder="Enter your address" required></textarea>
+    </div>
+
+    <!-- Notes -->
+    <div class="input-box">
+        <label>Additional Notes</label>
+
+        <textarea id="notes" placeholder="Optional"></textarea>
+    </div>
+
+    <button class="btn">
+        Schedule Pickup
+    </button>
+
+</form>
+
+</section>
+
+<div id="popup" class="popup">
+
+    <div class="popup-box">
+
+        <h2>✅ Pickup Request Submitted</h2>
+
+        <p>
+
+            Your pickup request has been received.
+
+            <br><br>
+
+            <strong>Pickup Date:</strong>
+
+            05 July 2026
+
+            <br><br>
+
+            Our pickup executive will contact you before arriving.
+
+        </p>
+       <button type="button" onclick="closePopup()" class="btn">Done</button>
+
+    </div>
+
+</div>
+
+<script>
+function showPopup(event){
+    event.preventDefault();
+    document.getElementById("popup").style.display="flex";
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+<script src="js/script.js"></script>
+<script>
+
+// Automatically select the fabric
+const params = new URLSearchParams(window.location.search);
+
+const fabric = params.get("fabric");
+
+if(fabric){
+
+    document.addEventListener("DOMContentLoaded",()=>{
+
+        document.getElementById("fabricSelect").value = fabric;
+
+    });
+
+}
+
+</script>
+
+<script type="module" src="JS/pickup.js"></script>
+<script type="module" src="JS/authCheck.js"></script>
+
+</body>
+</html>
